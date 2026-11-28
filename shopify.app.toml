@@ -1,0 +1,13 @@
+client_id = "00000000000000000000000000000000"
+name = "blank-scaffold"
+application_url = "https://example.com"
+embedded = true
+
+[access_scopes]
+scopes = ""
+
+[auth]
+redirect_urls = [ "https://example.com/api/auth/callback" ]
+
+[webhooks]
+api_version = "2026-10"
